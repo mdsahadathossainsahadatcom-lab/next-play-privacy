@@ -1,0 +1,6 @@
+{
+  "name": "Next Play — Legal & Privacy Center",
+  "description": "Official Privacy Policy, Terms of Service, and Account Deletion Portal for the Next Play Android application by Next Play Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
